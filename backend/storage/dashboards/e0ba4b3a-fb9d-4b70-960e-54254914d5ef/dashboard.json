@@ -1,0 +1,111 @@
+{
+    "dashboard_type": "ai_dashboard",
+    "dashboard_title": "AI Autonomous Intelligence",
+    "layout": [
+        {
+            "id": "ai_kpi_0",
+            "type": "kpi",
+            "title": "Avg age",
+            "query": "SELECT AVG(age) FROM data",
+            "value": 0,
+            "data": []
+        },
+        {
+            "id": "ai_kpi_1",
+            "type": "kpi",
+            "title": "Avg glucose_level",
+            "query": "SELECT AVG(glucose_level) FROM data",
+            "value": 0,
+            "data": []
+        },
+        {
+            "id": "ai_kpi_2",
+            "type": "kpi",
+            "title": "Avg cholesterol",
+            "query": "SELECT AVG(cholesterol) FROM data",
+            "value": 0,
+            "data": []
+        },
+        {
+            "id": "ai_chart_0",
+            "type": "chart",
+            "chart_type": "line",
+            "title": "Trend of age over time",
+            "query": "SELECT admission_date, age FROM data LIMIT 100",
+            "description": "Automatically generated line chart.",
+            "data": []
+        },
+        {
+            "id": "ai_chart_1",
+            "type": "chart",
+            "chart_type": "bar",
+            "title": "age by gender",
+            "query": "SELECT gender, age FROM data LIMIT 100",
+            "description": "Automatically generated bar chart.",
+            "data": []
+        },
+        {
+            "id": "ai_chart_2",
+            "type": "chart",
+            "chart_type": "bar",
+            "title": "age by diagnosis",
+            "query": "SELECT diagnosis, age FROM data LIMIT 100",
+            "description": "Automatically generated bar chart.",
+            "data": []
+        },
+        {
+            "id": "ai_chart_3",
+            "type": "chart",
+            "chart_type": "histogram",
+            "title": "Distribution of age",
+            "query": "SELECT age, COUNT(*) as count FROM data GROUP BY age",
+            "description": "Automatically generated histogram chart.",
+            "data": []
+        }
+    ],
+    "intelligence": {
+        "kpis": {
+            "total_records": 2000,
+            "top_numeric_columns": [
+                "age",
+                "glucose_level",
+                "cholesterol"
+            ],
+            "primary_metric": "age"
+        },
+        "recommended_charts": [
+            {
+                "chart_type": "line",
+                "x": "admission_date",
+                "y": "age",
+                "title": "Trend of age over time"
+            },
+            {
+                "chart_type": "bar",
+                "x": "gender",
+                "y": "age",
+                "title": "age by gender"
+            },
+            {
+                "chart_type": "bar",
+                "x": "diagnosis",
+                "y": "age",
+                "title": "age by diagnosis"
+            },
+            {
+                "chart_type": "histogram",
+                "x": "age",
+                "title": "Distribution of age"
+            }
+        ],
+        "relationships": [],
+        "executive_summary": "This dataset contains 2000 records with 100.0% data completeness. Critical focus identified on age. The most frequent gender is Male."
+    },
+    "correlations": [],
+    "summary": "This dataset contains 2000 records with 100.0% data completeness. Critical focus identified on age. The most frequent gender is Male.",
+    "mode": "auto_ai",
+    "dashboard_id": "e0ba4b3a-fb9d-4b70-960e-54254914d5ef",
+    "source_file": "cleaned_medical_patient_dataset.csv",
+    "generated_at": "2026-03-03T01:50:12.106184",
+    "status": "ready"
+}

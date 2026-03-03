@@ -1,0 +1,22 @@
+{
+    "dashboard_type": "query_dashboard",
+    "dashboard_title": "Query: 'Create dashboard'",
+    "layout": [
+        {
+            "id": "query_records_kpi",
+            "type": "kpi",
+            "title": "Total Records",
+            "query": "SELECT COUNT(*) FROM data",
+            "value": 2000,
+            "data": []
+        }
+    ],
+    "metrics": {
+        "total_records": 2000
+    },
+    "mode": "query",
+    "dashboard_id": "ef3434df-6057-43ee-b021-02c7cf7d0a17",
+    "source_file": "cleaned_medical_patient_dataset.csv",
+    "generated_at": "2026-03-03T01:41:35.471494",
+    "status": "ready"
+}

@@ -1,0 +1,46 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# ----------------------
+# Node / Frontend
+# ----------------------
+node_modules/
+dist/
+build/
+
+# Vite
+.vite/
+
+# ----------------------
+# IDE
+# ----------------------
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Jupyter / misc
+# ----------------------
+.ipynb_checkpoints/
